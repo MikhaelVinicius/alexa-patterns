@@ -17,7 +17,8 @@ public class ResumeCommand implements PlaybackCommand {
     this.player = Objects.requireNonNull(player, "player");
   }
 
-@Override
-public void execute() {
-  player.resume();
+  @Override
+  public void execute() {
+    player.resume();
+  }
 }

@@ -17,7 +17,8 @@ public class NextCommand implements PlaybackCommand {
     this.player = Objects.requireNonNull(player, "player");
   }
 
-@Override
-public void execute() {
-  player.next();
+  @Override
+  public void execute() {
+    player.next();
+  }
 }

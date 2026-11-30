@@ -17,7 +17,8 @@ public class StopCommand implements PlaybackCommand {
     this.player = Objects.requireNonNull(player, "player");
   }
 
-@Override
-public void execute() {
-  player.stop();
+  @Override
+  public void execute() {
+    player.stop();
+  }
 }
