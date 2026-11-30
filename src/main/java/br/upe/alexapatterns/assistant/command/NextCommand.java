@@ -17,9 +17,7 @@ public class NextCommand implements PlaybackCommand {
     this.player = Objects.requireNonNull(player, "player");
   }
 
-  @Override
-  public void execute() {
-    throw new UnsupportedOperationException(
-            "Implemente NextCommand.execute");
-  }
+@Override
+public void execute() {
+  player.next();
 }

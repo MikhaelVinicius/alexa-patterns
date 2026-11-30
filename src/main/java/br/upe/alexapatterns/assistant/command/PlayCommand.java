@@ -21,9 +21,7 @@ public class PlayCommand implements PlaybackCommand {
     this.tracks = List.copyOf(tracks);
   }
 
-  @Override
-  public void execute() {
-    throw new UnsupportedOperationException(
-            "Implemente PlayCommand.execute");
-  }
+@Override
+public void execute() {
+  player.play(tracks);
 }

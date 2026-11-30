@@ -17,9 +17,7 @@ public class PauseCommand implements PlaybackCommand {
     this.player = Objects.requireNonNull(player, "player");
   }
 
-  @Override
-  public void execute() {
-    throw new UnsupportedOperationException(
-            "Implemente PauseCommand.execute");
-  }
+@Override
+public void execute() {
+  player.pause();
 }
